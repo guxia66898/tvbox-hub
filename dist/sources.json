@@ -56,7 +56,7 @@
       "sites": 167,
       "type3": 130,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.8
+      "l2_pass_rate": 0.75
     },
     {
       "name": "哈基米",
@@ -64,23 +64,23 @@
       "sites": 167,
       "type3": 130,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.8
+      "l2_pass_rate": 0.75
     },
     {
       "name": "qist-电视聚合",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
-      "sites": 165,
-      "type3": 150,
+      "sites": 164,
+      "type3": 149,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.667
+      "l2_pass_rate": 0.6
     },
     {
       "name": "🌱道长线路 ┃ DRPY旗舰 [在线]",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-      "sites": 164,
-      "type3": 149,
+      "sites": 163,
+      "type3": 148,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.667
+      "l2_pass_rate": 0.6
     },
     {
       "name": "youhunwl-潇洒",
@@ -105,14 +105,6 @@
       "type3": 131,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.65
-    },
-    {
-      "name": "🐯小虎斑线路",
-      "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
-      "sites": 146,
-      "type3": 144,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
     },
     {
       "name": "❤️天天开心",
@@ -155,26 +147,26 @@
       "l2_pass_rate": null
     },
     {
-      "name": "潇洒",
-      "url": "https://9877.kstore.space/sun.json",
-      "sites": 116,
-      "type3": 116,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "🚀游魂┃潇洒线路",
       "url": "https://www.iyouhun.com/tv/xs",
-      "sites": 116,
-      "type3": 116,
+      "sites": 115,
+      "type3": 115,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
       "name": "🌟潇洒线路 ┃ 优质备用 [在线]",
       "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
-      "sites": 116,
-      "type3": 116,
+      "sites": 115,
+      "type3": 115,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "潇洒",
+      "url": "https://9877.kstore.space/sun.json",
+      "sites": 114,
+      "type3": 114,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
@@ -248,7 +240,7 @@
       "sites": 101,
       "type3": 73,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.7
+      "l2_pass_rate": 0.65
     },
     {
       "name": "🚀5-Clun在线",
@@ -256,7 +248,7 @@
       "sites": 101,
       "type3": 73,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.7
+      "l2_pass_rate": 0.65
     },
     {
       "name": "🚀无邪┃王二小线路",
@@ -275,8 +267,24 @@
       "l2_pass_rate": null
     },
     {
+      "name": "放牛娃💜线路",
+      "url": "http://tv.999888987.xyz",
+      "sites": 98,
+      "type3": 98,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
       "name": "kstore-wex",
       "url": "https://9280.kstore.space/wex.json",
+      "sites": 98,
+      "type3": 98,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "王二小放牛娃new镜像",
+      "url": "http://new.xn--4kq62z5rby2qupq9ub.top",
       "sites": 98,
       "type3": 98,
       "jar_kb": 64.0,
@@ -360,7 +368,7 @@
       "sites": 62,
       "type3": 46,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.938
+      "l2_pass_rate": 0.875
     },
     {
       "name": "小马💜线路",
@@ -368,7 +376,7 @@
       "sites": 62,
       "type3": 46,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.938
+      "l2_pass_rate": 0.875
     },
     {
       "name": "🚀7-香雅情",
@@ -447,14 +455,6 @@
       "url": "https://www.iyouhun.com/tv/lns",
       "sites": 37,
       "type3": 36,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
-    },
-    {
-      "name": "🚀游魂┃二月红",
-      "url": "https://www.iyouhun.com/tv/eyh",
-      "sites": 34,
-      "type3": 33,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
