@@ -35,14 +35,6 @@
       "l2_pass_rate": null
     },
     {
-      "name": "🌟道长",
-      "url": "https://raw.githubusercontent.com/qirenzhidao/tvbox18/main/XYQTVBox/drpy_js/drjs_config.json",
-      "sites": 230,
-      "type3": 230,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "qist-OK影视js聚合",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/js.json",
       "sites": 222,
@@ -59,7 +51,7 @@
       "l2_pass_rate": null
     },
     {
-      "name": "niubihu1-1号单仓",
+      "name": "🐯牛虎 ┃ 豆瓣热播 [在线]",
       "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
       "sites": 197,
       "type3": 175,
@@ -75,42 +67,42 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "🚀游魂┃哈基米线路",
-      "url": "https://www.iyouhun.com/tv/hjm",
-      "sites": 159,
-      "type3": 126,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.75
-    },
-    {
       "name": "哈基米",
       "url": "https://17264.kstore.space/%E5%93%88%E5%9F%BA%E7%B1%B3.png",
       "sites": 159,
       "type3": 126,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.75
+      "l2_pass_rate": 0.85
+    },
+    {
+      "name": "🚀游魂┃哈基米线路",
+      "url": "https://www.iyouhun.com/tv/hjm",
+      "sites": 159,
+      "type3": 126,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.85
     },
     {
       "name": "qist-电视聚合",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
-      "sites": 153,
-      "type3": 136,
+      "sites": 154,
+      "type3": 137,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
     {
       "name": "其他接口【apck.top】",
       "url": "https://qist.wyfc.qzz.io/jsm.json",
-      "sites": 152,
-      "type3": 135,
+      "sites": 153,
+      "type3": 136,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
     {
       "name": "🌱道长线路 ┃ DRPY旗舰 [在线]",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-      "sites": 152,
-      "type3": 135,
+      "sites": 153,
+      "type3": 136,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
@@ -147,22 +139,6 @@
       "l2_pass_rate": null
     },
     {
-      "name": "❤️天天开心",
-      "url": "https://play.iptv365.org/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api.json",
-      "sites": 126,
-      "type3": 124,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.5
-    },
-    {
-      "name": "🌟潇洒单仓pro",
-      "url": "https://github.com/niuber/niuber/raw/refs/heads/main/tvbox/TVBoxOSC/tvbox/api.json",
-      "sites": 125,
-      "type3": 125,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "香雅情接口【apck.top】",
       "url": "https://wget.la/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json",
       "sites": 124,
@@ -181,14 +157,6 @@
     {
       "name": "📺EasyTV ┃ 熵侦精选 [在线]",
       "url": "https://15318.kstore.space/easytv.jpg",
-      "sites": 123,
-      "type3": 123,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "EasyTV主力",
-      "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg",
       "sites": 123,
       "type3": 123,
       "jar_kb": 64.0,
@@ -267,6 +235,46 @@
       "l2_pass_rate": null
     },
     {
+      "name": "y456y摸鱼镜像",
+      "url": "http://www.y456y.com",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "摸鱼儿top镜像",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀游魂┃摸鱼线路",
+      "url": "https://www.iyouhun.com/tv/my",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🐟摸鱼接口 ┃ 4K极速 [在线]",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "fish.json",
+      "url": "https://6800.kstore.vip/fish.json",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
       "name": "chitue-dongli聚合",
       "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
       "sites": 93,
@@ -323,14 +331,6 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "❤️OK",
-      "url": "https://play.iptv365.org/OK/api.json",
-      "sites": 76,
-      "type3": 75,
-      "jar_kb": 25.3,
-      "l2_pass_rate": 1.0
-    },
-    {
       "name": "🚀游魂┃PG线路",
       "url": "https://www.iyouhun.com/tv/pg",
       "sites": 74,
@@ -347,7 +347,7 @@
       "l2_pass_rate": 0.167
     },
     {
-      "name": "szyyds-x接口",
+      "name": "💎小马线路",
       "url": "https://szyyds.cn/tv/x.json",
       "sites": 62,
       "type3": 46,
