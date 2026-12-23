@@ -19,18 +19,18 @@
       "l2_pass_rate": null
     },
     {
-      "name": "高天接口【apck.top】",
-      "url": "https://wget.la/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "name": "高天接口【apkck.top】",
+      "url": "https://g.blfrp.cn/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
       "sites": 298,
       "type3": 298,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
-      "name": "高天接口【apkck.top】",
-      "url": "https://g.blfrp.cn/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-      "sites": 298,
-      "type3": 298,
+      "name": "🌟道长",
+      "url": "https://raw.githubusercontent.com/qirenzhidao/tvbox18/main/XYQTVBox/drpy_js/drjs_config.json",
+      "sites": 230,
+      "type3": 230,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
@@ -59,6 +59,22 @@
       "l2_pass_rate": 1.0
     },
     {
+      "name": "🚀游魂┃哈基米线路",
+      "url": "https://www.iyouhun.com/tv/hjm",
+      "sites": 162,
+      "type3": 129,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.8
+    },
+    {
+      "name": "哈基米",
+      "url": "https://17264.kstore.space/%E5%93%88%E5%9F%BA%E7%B1%B3.png",
+      "sites": 162,
+      "type3": 129,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.8
+    },
+    {
       "name": "youhunwl-潇洒",
       "url": "https://raw.githubusercontent.com/youhunwl/TVBox/master/%E6%BD%87%E6%B4%92.txt",
       "sites": 161,
@@ -67,64 +83,32 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "🚀游魂┃哈基米线路",
-      "url": "https://www.iyouhun.com/tv/hjm",
-      "sites": 161,
-      "type3": 128,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.85
-    },
-    {
-      "name": "哈基米",
-      "url": "https://17264.kstore.space/%E5%93%88%E5%9F%BA%E7%B1%B3.png",
-      "sites": 161,
-      "type3": 128,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.85
-    },
-    {
-      "name": "qist-电视聚合",
-      "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
-      "sites": 154,
-      "type3": 137,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
-    },
-    {
-      "name": "其他接口【apck.top】",
-      "url": "https://qist.wyfc.qzz.io/jsm.json",
-      "sites": 153,
-      "type3": 136,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
-    },
-    {
-      "name": "🌱道长线路 ┃ DRPY旗舰 [在线]",
-      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-      "sites": 153,
-      "type3": 136,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
-    },
-    {
       "name": "🐯小虎斑线路",
       "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
-      "sites": 152,
-      "type3": 150,
+      "sites": 155,
+      "type3": 153,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
-      "name": "🚀1-心魔在线",
-      "url": "https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-      "sites": 151,
-      "type3": 131,
+      "name": "qist-电视聚合",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
+      "sites": 153,
+      "type3": 136,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.65
+      "l2_pass_rate": 0.941
     },
     {
-      "name": "心魔接口【apck.top】",
-      "url": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "name": "🌱道长线路 ┃ DRPY旗舰 [在线]",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "sites": 152,
+      "type3": 135,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.941
+    },
+    {
+      "name": "🚀1-心魔在线",
+      "url": "https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "sites": 151,
       "type3": 131,
       "jar_kb": 64.0,
@@ -139,20 +123,20 @@
       "l2_pass_rate": 0.65
     },
     {
-      "name": "Nostr接口【apck.top】",
-      "url": "https://3092.kstore.space/api.json",
-      "sites": 127,
-      "type3": 127,
+      "name": "❤️天天开心",
+      "url": "https://play.iptv365.org/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api.json",
+      "sites": 126,
+      "type3": 124,
       "jar_kb": 64.0,
-      "l2_pass_rate": null
+      "l2_pass_rate": 0.5
     },
     {
-      "name": "香雅情接口【apck.top】",
-      "url": "https://wget.la/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json",
-      "sites": 124,
-      "type3": 113,
+      "name": "🌟潇洒单仓pro",
+      "url": "https://github.com/niuber/niuber/raw/refs/heads/main/tvbox/TVBoxOSC/tvbox/api.json",
+      "sites": 125,
+      "type3": 125,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.625
+      "l2_pass_rate": null
     },
     {
       "name": "XYQ 接口【apkck.top】",
@@ -179,36 +163,12 @@
       "l2_pass_rate": null
     },
     {
-      "name": "🚀游魂┃潇洒线路",
-      "url": "https://www.iyouhun.com/tv/xs",
-      "sites": 111,
-      "type3": 111,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🌟潇洒线路 ┃ 优质备用 [在线]",
-      "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
-      "sites": 111,
-      "type3": 111,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "潇洒接口【apck.top】",
-      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
-      "sites": 111,
-      "type3": 111,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "cluntop-box聚合",
       "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
       "sites": 110,
       "type3": 69,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.65
+      "l2_pass_rate": 0.7
     },
     {
       "name": "🚀5-Clun在线",
@@ -216,11 +176,27 @@
       "sites": 110,
       "type3": 69,
       "jar_kb": 64.0,
-      "l2_pass_rate": 0.65
+      "l2_pass_rate": 0.7
     },
     {
       "name": "潇洒",
       "url": "https://9877.kstore.space/sun.json",
+      "sites": 110,
+      "type3": 110,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀游魂┃潇洒线路",
+      "url": "https://www.iyouhun.com/tv/xs",
+      "sites": 110,
+      "type3": 110,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🌟潇洒线路 ┃ 优质备用 [在线]",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "sites": 110,
       "type3": 110,
       "jar_kb": 64.0,
@@ -275,6 +251,30 @@
       "l2_pass_rate": null
     },
     {
+      "name": "🐟摸鱼接口 ┃ 4K极速 [在线]",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "fish.json",
+      "url": "https://6800.kstore.vip/fish.json",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀无邪┃王二小线路",
+      "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
+      "sites": 98,
+      "type3": 98,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
       "name": "chitue-dongli聚合",
       "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
       "sites": 93,
@@ -285,14 +285,6 @@
     {
       "name": "kstore16151线路",
       "url": "https://16151.kstore.space",
-      "sites": 93,
-      "type3": 89,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
-    },
-    {
-      "name": "东篱接口【apck.top】",
-      "url": "https://wget.la/https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
       "sites": 93,
       "type3": 89,
       "jar_kb": 64.0,
@@ -331,6 +323,14 @@
       "l2_pass_rate": 1.0
     },
     {
+      "name": "❤️OK",
+      "url": "https://play.iptv365.org/OK/api.json",
+      "sites": 76,
+      "type3": 75,
+      "jar_kb": 25.3,
+      "l2_pass_rate": 1.0
+    },
+    {
       "name": "🚀游魂┃PG线路",
       "url": "https://www.iyouhun.com/tv/pg",
       "sites": 74,
@@ -352,7 +352,7 @@
       "sites": 62,
       "type3": 46,
       "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
+      "l2_pass_rate": 0.938
     },
     {
       "name": "小马💜线路",
@@ -360,7 +360,7 @@
       "sites": 62,
       "type3": 46,
       "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
+      "l2_pass_rate": 0.938
     },
     {
       "name": "🚀7-香雅情",
@@ -427,7 +427,7 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "骚零接口【apck.top】",
+      "name": "❤️骚零",
       "url": "https://play.iptv365.org/%E9%AA%9A%E9%9B%B6/api.json",
       "sites": 37,
       "type3": 34,
@@ -467,7 +467,7 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "茄子接口【apck.top】",
+      "name": "茄子接口【apkck.top】",
       "url": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json",
       "sites": 33,
       "type3": 32,
