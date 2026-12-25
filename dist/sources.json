@@ -61,16 +61,16 @@
     {
       "name": "🚀游魂┃哈基米线路",
       "url": "https://www.iyouhun.com/tv/hjm",
-      "sites": 163,
-      "type3": 130,
+      "sites": 164,
+      "type3": 131,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.85
     },
     {
       "name": "哈基米",
       "url": "https://17264.kstore.space/%E5%93%88%E5%9F%BA%E7%B1%B3.png",
-      "sites": 163,
-      "type3": 130,
+      "sites": 164,
+      "type3": 131,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.85
     },
@@ -83,18 +83,26 @@
       "l2_pass_rate": 1.0
     },
     {
+      "name": "🐯小虎斑线路",
+      "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
+      "sites": 156,
+      "type3": 154,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
       "name": "qist-电视聚合",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
-      "sites": 153,
-      "type3": 136,
+      "sites": 155,
+      "type3": 138,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
     {
       "name": "🌱道长线路 ┃ DRPY旗舰 [在线]",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-      "sites": 152,
-      "type3": 135,
+      "sites": 154,
+      "type3": 137,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
@@ -141,22 +149,38 @@
     {
       "name": "📺EasyTV ┃ 熵侦精选 [在线]",
       "url": "https://15318.kstore.space/easytv.jpg",
-      "sites": 121,
-      "type3": 121,
+      "sites": 123,
+      "type3": 123,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
       "name": "EasyTV主力",
       "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg",
-      "sites": 121,
-      "type3": 121,
+      "sites": 122,
+      "type3": 122,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
       "name": "潇洒",
       "url": "https://9877.kstore.space/sun.json",
+      "sites": 112,
+      "type3": 112,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀游魂┃潇洒线路",
+      "url": "https://www.iyouhun.com/tv/xs",
+      "sites": 112,
+      "type3": 112,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🌟潇洒线路 ┃ 优质备用 [在线]",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "sites": 112,
       "type3": 112,
       "jar_kb": 64.0,
@@ -177,22 +201,6 @@
       "type3": 69,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.7
-    },
-    {
-      "name": "🚀游魂┃潇洒线路",
-      "url": "https://www.iyouhun.com/tv/xs",
-      "sites": 110,
-      "type3": 110,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🌟潇洒线路 ┃ 优质备用 [在线]",
-      "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
-      "sites": 110,
-      "type3": 110,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
     },
     {
       "name": "kimwang1978-PG单仓",
@@ -259,14 +267,6 @@
       "l2_pass_rate": null
     },
     {
-      "name": "🚀无邪┃王二小线路",
-      "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "🚀无邪┃王二小备用",
       "url": "https://9280.kstore.vip/newwex.json",
       "sites": 99,
@@ -293,6 +293,22 @@
     {
       "name": "王二小放牛娃new镜像",
       "url": "http://new.xn--4kq62z5rby2qupq9ub.top",
+      "sites": 99,
+      "type3": 99,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀游魂┃王二小线路",
+      "url": "https://www.iyouhun.com/tv/wex",
+      "sites": 99,
+      "type3": 99,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀王二小线 ┃ 综合推荐 [在线]",
+      "url": "http://new.xn--4kq62z5rby2qupq9ub.top/",
       "sites": 99,
       "type3": 99,
       "jar_kb": 64.0,
@@ -371,7 +387,7 @@
       "l2_pass_rate": 0.167
     },
     {
-      "name": "💎小马线路",
+      "name": "szyyds-x接口",
       "url": "https://szyyds.cn/tv/x.json",
       "sites": 62,
       "type3": 46,
@@ -401,22 +417,6 @@
       "type3": 47,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
-    },
-    {
-      "name": "dxawi",
-      "url": "https://dxawi.github.io/0/0.json",
-      "sites": 48,
-      "type3": 45,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.667
-    },
-    {
-      "name": "🚀游魂┃牛播一",
-      "url": "https://www.iyouhun.com/tv/nb",
-      "sites": 48,
-      "type3": 45,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.667
     },
     {
       "name": "252035-FongMi接口",
