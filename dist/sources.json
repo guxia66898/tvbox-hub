@@ -59,22 +59,6 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "哈基米",
-      "url": "https://17264.kstore.space/%E5%93%88%E5%9F%BA%E7%B1%B3.png",
-      "sites": 166,
-      "type3": 133,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.85
-    },
-    {
-      "name": "🚀游魂┃哈基米线路",
-      "url": "https://www.iyouhun.com/tv/hjm",
-      "sites": 166,
-      "type3": 133,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.85
-    },
-    {
       "name": "🐯小虎斑线路",
       "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
       "sites": 165,
@@ -93,16 +77,16 @@
     {
       "name": "qist-电视聚合",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json",
-      "sites": 159,
-      "type3": 142,
+      "sites": 154,
+      "type3": 137,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
     {
       "name": "🌱道长线路 ┃ DRPY旗舰 [在线]",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-      "sites": 158,
-      "type3": 141,
+      "sites": 153,
+      "type3": 136,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },
@@ -149,32 +133,16 @@
     {
       "name": "📺EasyTV ┃ 熵侦精选 [在线]",
       "url": "https://15318.kstore.space/easytv.jpg",
-      "sites": 124,
-      "type3": 124,
+      "sites": 120,
+      "type3": 120,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
     {
       "name": "EasyTV主力",
       "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg",
-      "sites": 124,
-      "type3": 124,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🚀游魂┃潇洒线路",
-      "url": "https://www.iyouhun.com/tv/xs",
-      "sites": 111,
-      "type3": 111,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🌟潇洒线路 ┃ 优质备用 [在线]",
-      "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
-      "sites": 111,
-      "type3": 111,
+      "sites": 120,
+      "type3": 120,
       "jar_kb": 64.0,
       "l2_pass_rate": null
     },
@@ -203,8 +171,16 @@
       "l2_pass_rate": 0.091
     },
     {
-      "name": "潇洒",
-      "url": "https://9877.kstore.space/sun.json",
+      "name": "🚀游魂┃潇洒线路",
+      "url": "https://www.iyouhun.com/tv/xs",
+      "sites": 106,
+      "type3": 106,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🌟潇洒线路 ┃ 优质备用 [在线]",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "sites": 106,
       "type3": 106,
       "jar_kb": 64.0,
@@ -299,14 +275,6 @@
       "l2_pass_rate": null
     },
     {
-      "name": "王二小放牛娃new镜像",
-      "url": "http://new.xn--4kq62z5rby2qupq9ub.top",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "🚀游魂┃王二小线路",
       "url": "https://www.iyouhun.com/tv/wex",
       "sites": 99,
@@ -317,6 +285,30 @@
     {
       "name": "🚀王二小线 ┃ 综合推荐 [在线]",
       "url": "http://new.xn--4kq62z5rby2qupq9ub.top/",
+      "sites": 99,
+      "type3": 99,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "王二小备",
+      "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
+      "sites": 99,
+      "type3": 99,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🐂王二小🐮",
+      "url": "https://9280.kstore.vip/aiwex.json",
+      "sites": 99,
+      "type3": 99,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "wex.json",
+      "url": "https://d.kstore.dev/download/9280/wex.json",
       "sites": 99,
       "type3": 99,
       "jar_kb": 64.0,
@@ -481,6 +473,14 @@
       "type3": 27,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.667
+    },
+    {
+      "name": "gh-tvbox-config",
+      "url": "https://raw.githubusercontent.com/adminccll/tvbox-config/main/tv-safe.json",
+      "sites": 22,
+      "type3": 8,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.929
     }
   ]
 }
